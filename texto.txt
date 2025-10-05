@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosso Cantinho Romântico</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(to bottom, #ffccd5, #fff);
+            overflow-x: hidden;
+        }
+        .login-container, .content {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+            max-width: 90%;
+            width: 400px;
+            margin: 20px;
+        }
+        .content h1 {
+            color: #d81b60;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+        .content p {
+            color: #333;
+            line-height: 1.6;
+        }
+        .content img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin: 15px 0;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        input, button {
+            padding: 10px;
+            margin: 10px 0;
+            width: 100%;
+            box-sizing: border-box;
+            border-radius: 5px;
+            border: 1px solid #d81b60;
+        }
+        button {
+            background-color: #d81b60;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #b0003a;
+        }
+        .hidden {
+            display: none;
+        }
+        .heart {
+            color: #d81b60;
+            font-size: 1.2em;
+            animation: heartbeat 1.5s infinite;
+        }
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+        .tiktok-embed {
+            margin-top: 20px;
+            max-width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div id="login" class="login-container">
+        <h2>Nosso Cantinho Secreto <span class="heart">♥</span></h2>
+        <input type="password" id="password" placeholder="Digite a senha do nosso amor">
+        <button onclick="checkPassword()">Entrar</button>
+    </div>
+    <div id="content" class="content hidden">
+        <h1>Para Você, Meu Amor <span class="heart">♥</span></h1>
+        <p>Hoje completamos 1 ano juntos, e é impossível não olhar para trás e lembrar de tudo o que já vivemos até aqui. Foram dias de alegrias imensas, abraços, risadas, momentos em que tudo parecia perfeito...</p>
+        <!-- Foto 1: Link direto da sua primeira imagem -->
+        <img src="https://drive.google.com/uc?export=view&id=1R5iRhqMcFbqc5vEqC4AIqof5kshhe03D" alt="Nossa Foto 1">
+        <p>...mas também passamos por dificuldades, aqueles instantes em que a vida nos testou e mostrou que nem sempre as coisas seriam fáceis. E é justamente aí que percebi a força do que sentimos: mesmo nos dias ruins, a gente escolheu ficar, escolheu lutar e segurar a mão um do outro.</p>
+        <!-- Foto 2: Link direto da sua segunda imagem -->
+        <img src="https://drive.google.com/uc?export=view&id=1SzufUuZ7avA772DNPJqM2tf5-hv9Mxfz" alt="Nossa Foto 2">
+        <p>Quero te agradecer por cada detalhe: pelas conversas que me acalmam, pela paciência quando eu mais preciso, e até pelos pequenos gestos que parecem simples, mas que fazem toda a diferença.</p>
+        <!-- Foto 3: Link direto da sua terceira imagem -->
+        <img src="https://drive.google.com/uc?export=view&id=1oRGSNLnFfE3pIbC_OQf-5x-99LLEbBCi" alt="Nossa Foto 3">
+        <p>Obrigado por dividir comigo não só os momentos felizes, mas também as lágrimas e os silêncios. Um ano pode parecer pouco, mas parece que já tem muito mais que isso, porque foram tantas coisas, aprendizados e lembranças.</p>
+        <!-- Foto 4: Link direto da sua quarta imagem -->
+        <img src="https://drive.google.com/uc?export=view&id=1JbXXcd02yp4obaVNMoPSiCxM3V_rsdl3" alt="Nossa Foto 4">
+        <p>Esse tempo me mostrou que amar é muito mais do que palavras bonitas: é cuidado, é presença, é parceria, é caminhar junto mesmo quando a estrada não é perfeita. Esse é só o primeiro de muitos anos que estão por vir. Que a gente continue crescendo, aprendendo, errando e acertando juntos, sempre com a certeza de que um tem no outro o seu lar.</p>
+        <!-- Foto 5: Link direto da sua quinta imagem -->
+        <img src="https://drive.google.com/uc?export=view&id=1nr9SL43ssyUTiNDpwbEWopnA6QK1N58S" alt="Nossa Foto 5">
+        <p>E mais uma vez, obrigado por não soltar a minha mão, mesmo quando eu decidi sozinho soltar a sua, e por depois de tudo que fiz por decisão própria, ter me aceito de volta. Eu te amo, e sou imensamente grato por cada dia desses 365 em que você esteve comigo. Eu te amo. ❤️ Ass: relíquia eu 😘</p>
+        <!-- Player da música do TikTok com autoplay -->
+        <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@latefeelings1/video/7541600011830775053" data-video-id="7541600011830775053" style="max-width: 100%;margin: 0 auto;">
+            <section>
+                <div style="position: relative; display: inline-block; width: 100%; max-width: 100%; padding-bottom: 177.78%; overflow: hidden;">
+                    <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;" src="https://www.tiktok.com/embed/v2/7541600011830775053?autoplay=1" scrolling="no" allowfullscreen></iframe>
+                </div>
+            </section>
+        </blockquote>
+        <script async src="https://www.tiktok.com/embed.js"></script>
+    </div>
+
+    <script>
+        function checkPassword() {
+            const password = document.getElementById('password').value;
+            const correctPassword = 'amorEterno123'; // Substitua pela sua senha aqui
+            if (password === correctPassword) {
+                document.getElementById('login').classList.add('hidden');
+                document.getElementById('content').classList.remove('hidden');
+            } else {
+                alert('Senha incorreta! Tente novamente, meu amor.');
+            }
+        }
+    </script>
+</body>
+</html>
